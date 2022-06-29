@@ -12,6 +12,7 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
  
 **Fix:** Make sure that the `Deep-Learning-Playground` folder is outside of OneDrive. OneDrive has tendency to sync and that takes a while since `/node_modules` directory is HUGE!
 
+
 2. **Issue:** Dev Server has been initialized using an options object that does not match the API Schema. -options.allowedHosts[0] should be a non-empty string
  
 **Fix:** Go into `package.json` in `frontend/playground-frontend` directory in the project, change `react-scripts` version from `5.*` to `4.0.3`. Then, run `npm install` followed by `npm start` and ensure that localhost:3000 pops up! See this [link](https://stackoverflow.com/questions/70374005/invalid-options-object-dev-server-has-been-initialized-using-an-options-object)

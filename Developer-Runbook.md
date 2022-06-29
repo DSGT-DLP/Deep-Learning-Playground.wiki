@@ -79,4 +79,11 @@ seeing a drag and drop and some dropdowns along with a train button.
 **the website run on your `localhost:3000`**
 
 
+# Tech Stack
+Below are the tools/technologies we use
+* Python
+* React.js
+* Flask
+* AWS (ECS + Fargate, ECR, EC2, Route53, Load Balancer)
+* Docker
 

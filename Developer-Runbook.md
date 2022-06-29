@@ -1,8 +1,5 @@
 # Developer Runbook
-
-﻿
-
-
+This page contains information on running the application as a developer when you want to make local changes
 
 # Deep Learning Playground Onboarding
 

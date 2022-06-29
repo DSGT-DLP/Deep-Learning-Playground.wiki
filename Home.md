@@ -8,5 +8,12 @@ TLDR: Make ML and DL as easy as drag/drop and clicking buttons just like Scratch
 
 
 ## Functionalities
+Functionality is best shown through the website. You can access the GIF on our `About` page.
+
+You have the ability to upload or link your data file, drag/drop the building blocks (ie: layers), specify your loss function and other important metadata and your model will train and give you the results + model architecture files
 
 ## Contact Information
+
+| Name | Phone Number | Email Address|
+| ----------- | ----------- |----------|
+| Karthik Subramanian | 908-240-0310       |karkir0003@gmail.com|

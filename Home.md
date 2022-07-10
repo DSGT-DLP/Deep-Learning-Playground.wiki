@@ -14,8 +14,8 @@ You have the ability to upload or link your data file, drag/drop the building bl
 
 ## Contact Information for our Dev Team
 
-| Name | Phone Number | Email Address|
-| ----------- | ----------- |----------|
+| Name | Phone Number | Email Address|Github Username|
+| ----------- | ----------- |----------|----------|
 | Karthik Subramanian | 908-240-0310       |karkir0003@gmail.com|karkir0003|
 | Faris Durrani | 6789569655 |  afarisdurrani@gmail.com|farisdurrani|
 | Aniketh Swain | 4016016107 | swainaniketh@gmail.com|anikethswain|

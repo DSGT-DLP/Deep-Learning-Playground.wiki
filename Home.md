@@ -16,17 +16,17 @@ You have the ability to upload or link your data file, drag/drop the building bl
 
 | Name | Phone Number | Email Address|
 | ----------- | ----------- |----------|
-| Karthik Subramanian | 908-240-0310       |karkir0003@gmail.com|
-| Faris Durrani | 6789569655 |  afarisdurrani@gmail.com|
-| Aniketh Swain | 4016016107 | swainaniketh@gmail.com|
-| Avaye Dawadi | 4702658592| avaye.dawadi@gmail.com|
-| Kinshuk Phalke | 4045197018| phalkekinshuk@gmail.com|
-|Nicholas Zhang|862-294-7457| nicholas.zhang@gmail.com|
-|Emma Lawton|4705250103| emmajlawton612@gmail.com|
-|Vidushi Maheswari|4046441217| vidushi.maheshwari12@gmail.com|
-|Samarth Chadna|4706672886 (for whatsapp)| samarthchandna52@gmail.com|
-|Dhruv Pargai|+91 9999559515| dhruvpargai1996@gmail.com|
-|Juan Diego|4702628187| jdcaicedo.jdc@gmail.com|
-|Jessi Chen|7036276826| chenrunjie2002@gmail.com|
-|Andrew Peng|1-612-470-7535| andrewpeng02@gmail.com|
+| Karthik Subramanian | 908-240-0310       |karkir0003@gmail.com|karkir0003|
+| Faris Durrani | 6789569655 |  afarisdurrani@gmail.com|farisdurrani|
+| Aniketh Swain | 4016016107 | swainaniketh@gmail.com|anikethswain|
+| Avaye Dawadi | 4702658592| avaye.dawadi@gmail.com|avayedawadi|
+| Kinshuk Phalke | 4045197018| phalkekinshuk@gmail.com|xinslu|
+|Nicholas Zhang|862-294-7457| nicholas.zhang@gmail.com|nzhang321|
+|Emma Lawton|4705250103| emmajlawton612@gmail.com|ejlawton612|
+|Vidushi Maheswari|4046441217| vidushi.maheshwari12@gmail.com|vidushiMaheshwari|
+|Samarth Chadna|4706672886 (for whatsapp)| samarthchandna52@gmail.com|samarth52|
+|Dhruv Pargai|+91 9999559515| dhruvpargai1996@gmail.com|Dhruvpargai|
+|Juan Diego|4702628187| jdcaicedo.jdc@gmail.com|JuanCaicedo119|
+|Jessi Chen|7036276826| chenrunjie2002@gmail.com|jcrunjie|
+|Andrew Peng|1-612-470-7535| andrewpeng02@gmail.com|andrewpeng02|
 

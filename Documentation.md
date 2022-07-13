@@ -1,4 +1,4 @@
-# **Pretrained Models (/backend/pretrained.py)**
+# **Pretrained Models ('/backend/pretrained.py')**
 
 The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at backend/dl_results.csv, and a .pth file is generated at frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pth
 

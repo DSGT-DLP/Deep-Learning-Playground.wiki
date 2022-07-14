@@ -1,7 +1,7 @@
 # About
 This page contains documentation for the files in the `/backend` directory of the Github repo. This page is regularly updated when new changes are added to these files.
 
-## **Dataset Handler (`/backend/dataset.py`)**
+## **General Dataset Handler (`/backend/dataset.py`)**
 This file handles the part where the dataset is read in for training. The user can upload a dataset in the following ways (right now):
 * As a URL to the raw csv file
 * Directly upload the dataset to the website
@@ -15,6 +15,13 @@ This file handles the part where the dataset is read in for training. The user c
 ### Usage
 In terms of usage, it's pretty straightforward. Simply invoke the function with the proper parameters and you should be all set. However, we don't actually have the developers directly use this file as other endpoints in the backend call functions from this file on the user's behalf. 
 
+## **Default Data Handler (`/backend/default_datasets.py`)**
+Sometimes, the user simply wants to play around with deep learning models without the need to upload a dataset. Our application supplies some default datasets that the user can choose from as an alternative. When the user selects the "default dataset name" from the frontend dropdown (ie: boston housing, california housing, wine, iris, etc), we use `sklearn.datasets` to read in the selected default dataset and return a `pd.DataFrame` for the `dl_trainer` endpoint to use. 
+
+### Usage
+```
+get_default_dataset("iris")
+```
 ## **Pretrained Models (`/backend/pretrained.py`)**
 
 The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pth file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pth`

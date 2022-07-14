@@ -1,4 +1,21 @@
-# **Pretrained Models (`/backend/pretrained.py`)**
+# About
+This page contains documentation for the files in the `/backend` directory of the Github repo. This page is regularly updated when new changes are added to these files.
+
+## **Dataset Handler (`/backend/dataset.py`)**
+This file handles the part where the dataset is read in for training. The user can upload a dataset in the following ways (right now):
+* As a URL to the raw csv file
+* Directly upload the dataset to the website
+* Load in a zipped file (**For image data at least right now**)
+
+### Endpoints
+- `read_dataset(url)`: Given URL, generate csv file that's locally stored in order to train the deep learning model
+- `read_local_csv_file(file_path)`: Given file path to csv (from user uploading the file), read it in
+- `loader_from_zipped(zipped_file, train_transform, test_transform)`: Given a path to zip file, read it in. The zip file structure is explained in "Pretrained Models" section of the page. `train_transform` are set of data transformations to apply to the `/train` folder in the zip file while `test_transform` are set of data transformations to apply to the `/test` folder in the zip file
+
+### Usage
+In terms of usage, it's pretty straightforward. Simply invoke the function with the proper parameters and you should be all set. However, we don't actually have the developers directly use this file as other endpoints in the backend call functions from this file on the user's behalf. 
+
+## **Pretrained Models (`/backend/pretrained.py`)**
 
 The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pth file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pth`
 

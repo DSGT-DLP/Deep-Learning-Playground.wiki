@@ -4,7 +4,7 @@
    <li>[[Home]]</li>
    <li>[[Backend Documentation]]</li>
    <ul>
-   <li>[`backend/pretrained_models.py`](wiki/Backend Documentation#pretrained-models-backendpretrainedpy)</li>
+   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#pretrained-models-backendpretrainedpy"><code>backend/pretrained_models.py</code></a></li>
    </ul>
    <li>[[Bug Manual]]</li>
    <li>[[Developer Runbook]]</li>

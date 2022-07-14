@@ -18,7 +18,7 @@ In terms of usage, it's pretty straightforward. Simply invoke the function with 
 ## **Default Data Handler (`/backend/default_datasets.py`)**
 Sometimes, the user simply wants to play around with deep learning models without the need to upload a dataset. Our application supplies some default datasets that the user can choose from as an alternative. When the user selects the "default dataset name" from the frontend dropdown (ie: boston housing, california housing, wine, iris, etc), we use `sklearn.datasets` to read in the selected default dataset and return a `pd.DataFrame` for the `dl_trainer` endpoint to use. 
 
-### Usage
+### Example Usage
 ```
 get_default_dataset("iris")
 ```

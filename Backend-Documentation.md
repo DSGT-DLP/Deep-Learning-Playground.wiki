@@ -21,6 +21,11 @@ Sometimes, the user simply wants to play around with deep learning models withou
 ### Example Usage
 ```
 get_default_dataset("iris")
+train_loader, valid_loader = loader_from_zipped(
+    "../tests/zip_files/double_zipped.zip", 
+    train_transform=[transforms.ToTensor(),
+                        transforms.RandomChoice(transforms=[transforms.ToTensor()])] # do NOT add transforms.Compose. Enter valid transformation sequence
+                        )
 ```
 ## **Pretrained Models (`/backend/pretrained.py`)**
 

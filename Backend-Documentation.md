@@ -30,6 +30,12 @@ Sometimes, the user simply wants to play around with deep learning models withou
 ```
 get_default_dataset("iris")
 ```
+
+## **Evaluation Metrics (`/backend/dl_eval.py`)**
+This file contains functions to calculate evaluation metrics. Right now, we have support for computing accuracy for classification problems. 
+
+We call the evaluation functions within `dl_eval.py` from `dl_trainer.py`, but keep in mind that for a function like `compute_accuracy()`, you take in the actual vs. predicted values as `torch.Tensor` format. Note that if your data was somehow in the form of a numpy array, it is relatively straightforward to convert the numpy arrays to `torch.Tensor`. 
+
 ## **Pretrained Models (`/backend/pretrained.py`)**
 
 The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pth file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pth`

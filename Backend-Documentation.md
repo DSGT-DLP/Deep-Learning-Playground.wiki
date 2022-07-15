@@ -67,3 +67,17 @@ train(
 3. ViT models are not fully compatible YET
 
 if you face any other error please tag @vidushiMaheshwari to it.
+
+## **Deep Learning Trainer (`/backend/dl_trainer.py`)**
+This file is a **very important** file in our codebase. This file is what orchestrates the process of training deep learning models for classification and regression problems. This function provides a general implementation for training a deep learning model in Pytorch epoch by epoch. For each epoch, the following happens:
+   * Start timer
+   * For each batch in the train loader, do the following
+   ** Set gradients to zero for optimization (gradient descent purposes)
+   ** Make prediction on the input
+   ** Evaluate loss criterion on prediction vs. actual output 
+   ** Backpropagation
+   ** Update weights
+   * Stop the timer
+   * Update running list of epoch train time, running list of train loss, running list of test loss
+
+The `dl_trainer` is capable of exporting a file called `dl_results.csv`, which is a table that has each epoch, train loss, test loss, time taken. We also store trained model weights + architecture in the form of ONNX and `.pt` files. ONNX files allow for a user to visualize model architecture on [netron.app](netron.app)

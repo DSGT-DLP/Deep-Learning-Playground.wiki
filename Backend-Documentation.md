@@ -15,17 +15,20 @@ This file handles the part where the dataset is read in for training. The user c
 ### Usage
 In terms of usage, it's pretty straightforward. Simply invoke the function with the proper parameters and you should be all set. However, we don't actually have the developers directly use this file as other endpoints in the backend call functions from this file on the user's behalf. 
 
+```
+train_loader, valid_loader = loader_from_zipped(
+    "../tests/zip_files/double_zipped.zip", 
+    train_transform=[transforms.ToTensor(),
+                        transforms.RandomChoice(transforms=[transforms.ToTensor()])] # do NOT add transforms.Compose. Enter valid transformation sequence
+                        )
+```
+
 ## **Default Data Handler (`/backend/default_datasets.py`)**
 Sometimes, the user simply wants to play around with deep learning models without the need to upload a dataset. Our application supplies some default datasets that the user can choose from as an alternative. When the user selects the "default dataset name" from the frontend dropdown (ie: boston housing, california housing, wine, iris, etc), we use `sklearn.datasets` to read in the selected default dataset and return a `pd.DataFrame` for the `dl_trainer` endpoint to use. 
 
 ### Example Usage
 ```
 get_default_dataset("iris")
-train_loader, valid_loader = loader_from_zipped(
-    "../tests/zip_files/double_zipped.zip", 
-    train_transform=[transforms.ToTensor(),
-                        transforms.RandomChoice(transforms=[transforms.ToTensor()])] # do NOT add transforms.Compose. Enter valid transformation sequence
-                        )
 ```
 ## **Pretrained Models (`/backend/pretrained.py`)**
 

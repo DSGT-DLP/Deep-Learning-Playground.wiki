@@ -32,14 +32,17 @@ get_default_dataset("iris")
 ```
 ## **Pretrained Models (`/backend/pretrained.py`)**
 
-The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pth file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pth`
+The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pt file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pt`
 
 The image dataset needs to be in a zipped folder with the following structure -- `root/train/class1/xxx.png root/train/class2/yyy.png` `root/valid/class1/123.png` `root/valid/class2/img.png` ... Example zipped file for this is `tests/zip_files/double_zipped.zip`
+
+A pretrained model is created by cutting an already estabilished architecture model (like resnet) into two or more parts. When the model is cut, it is divided into head and body. The parameters of body are kept the same from where the model is loaded, and the head is trained. 
 
 ### Endpoints
 -   `train()`: trains, saves train_loss, valid_loss and outputs a .pth file
 -   `get_all()`: returns all models supported
 
+### Example Usage
 ``` 
 train(
         zipped_file="../tests/zip_files/double_zipped.zip",
@@ -51,7 +54,8 @@ train(
         optimizer=SGD,
         lr=3e-4,
         n_classes=2,
-        train_transform = [torchvision.transforms.Resize((224, 224)), torchvision.transforms.ToTensor() ] ## Do NOT add torchvision.transforms.Compose()
+        train_transform = [torchvision.transforms.Resize((224, 224)), torchvision.transforms.ToTensor() ] ## Do NOT add torchvision.transforms.Compose(),
+        cut = 2 # cut the model from the second layer. second layer will go the head (can be a list as well)
     ) 
 ```
 

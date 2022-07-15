@@ -81,3 +81,15 @@ This file is a **very important** file in our codebase. This file is what orches
    * Update running list of epoch train time, running list of train loss, running list of test loss
 
 The `dl_trainer` is capable of exporting a file called `dl_results.csv`, which is a table that has each epoch, train loss, test loss, time taken. We also store trained model weights + architecture in the form of ONNX and `.pt` files. ONNX files allow for a user to visualize model architecture on [netron.app](netron.app)
+
+### Example Usage (bit pseudocode-ish)
+```
+model = nn.Sequential([nn.Linear(4, 10), nn.ReLU(), nn.Linear(10, 20), nn.ReLU(), nn.Linear(20, 3), nn.Softmax()])
+train, test = train_test_split(X, y, test_size=0.2)
+train_loader, test_loader = get_dataloaders(train, test)
+optimizer = torch.optim.SGD()
+criterion = torch.criterion.CELoss()
+epochs = 10
+problem_type = "CLASSIFICATION"
+train_deep_model(model, train_loader, test_loader, optimizer, criterion, epochs, problem_type)
+```

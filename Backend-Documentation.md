@@ -30,6 +30,12 @@ Sometimes, the user simply wants to play around with deep learning models withou
 ```
 get_default_dataset("iris")
 ```
+
+## **Evaluation Metrics (`/backend/dl_eval.py`)**
+This file contains functions to calculate evaluation metrics. Right now, we have support for computing accuracy for classification problems. 
+
+We call the evaluation functions within `dl_eval.py` from `dl_trainer.py`, but keep in mind that for a function like `compute_accuracy()`, you take in the actual vs. predicted values as `torch.Tensor` format. Note that if your data was somehow in the form of a numpy array, it is relatively straightforward to convert the numpy arrays to `torch.Tensor`. 
+
 ## **Pretrained Models (`/backend/pretrained.py`)**
 
 The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pt file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pt`
@@ -65,3 +71,29 @@ train(
 3. ViT models are not fully compatible YET
 
 if you face any other error please tag @vidushiMaheshwari to it.
+
+## **Deep Learning Trainer (`/backend/dl_trainer.py`)**
+This file is a **very important** file in our codebase. This file is what orchestrates the process of training deep learning models for classification and regression problems. This function provides a general implementation for training a deep learning model in Pytorch epoch by epoch. For each epoch, the following happens:
+   * Start timer
+   * For each batch in the train loader, do the following
+   ** Set gradients to zero for optimization (gradient descent purposes)
+   ** Make prediction on the input
+   ** Evaluate loss criterion on prediction vs. actual output 
+   ** Backpropagation
+   ** Update weights
+   * Stop the timer
+   * Update running list of epoch train time, running list of train loss, running list of test loss
+
+The `dl_trainer` is capable of exporting a file called `dl_results.csv`, which is a table that has each epoch, train loss, test loss, time taken. We also store trained model weights + architecture in the form of ONNX and `.pt` files. ONNX files allow for a user to visualize model architecture on [netron.app](netron.app)
+
+### Example Usage (bit pseudocode-ish)
+```
+model = nn.Sequential([nn.Linear(4, 10), nn.ReLU(), nn.Linear(10, 20), nn.ReLU(), nn.Linear(20, 3), nn.Softmax()])
+train, test = train_test_split(X, y, test_size=0.2)
+train_loader, test_loader = get_dataloaders(train, test)
+optimizer = torch.optim.SGD()
+criterion = torch.criterion.CELoss()
+epochs = 10
+problem_type = "CLASSIFICATION"
+train_deep_model(model, train_loader, test_loader, optimizer, criterion, epochs, problem_type)
+```

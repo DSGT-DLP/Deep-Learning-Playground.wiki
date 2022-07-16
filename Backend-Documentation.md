@@ -98,6 +98,51 @@ problem_type = "CLASSIFICATION"
 train_deep_model(model, train_loader, test_loader, optimizer, criterion, epochs, problem_type)
 ```
 
+## **Driver (`/backend/driver.py`)**
+This file is a **very important** file in the backend. It essentially acts as the point of entry into the backend
+
+### `ml_drive()`: Endpoint that trains classical ML model based on user specifications
+### `dl_drive()`: Endpoint that trains classical DL model based on user specifications
+### `root()`: Flask Route to send files from one directory to another
+### `train_and_output()`: Flask Route that right now trains DL model (frontend will hit this endpoint to run `dl_drive()` and JSONified output is sent back)
+### `send_email_route()`: Endpoint to send email notification to user about their model + training result attachments. This function acts as a wrapper to an AWS API Gateway endpoint that invokes a lambda to send email notification (via AWS SES) through the `send_email()` function. TLDR, the flow is `send_email_route()` -> `send_email()` -> API Gateway -> AWS Lambda -> AWS SES
+
+Note that we run the app on host 0.0.0.0 to allow for backend and frontend to be served on the same port. It's crucial for our app to work properly in production
+
+## **Email Notifier (`/backend/email_notifier.py`)**
+Endpoint that takes in email address, subject, body, attachment and sends email notification to user. This file actually does the invoking of our API Gateway endpoint which connects to AWS Lambda + AWS SES. When the user enters an email account in the website and model training happens successfully, our driver function will call this function/route.
+
+## **Loss Functions (`/backend/loss.py`)**
+Endpoint that contains the `compute_loss()` function in order to compute the loss between predicted vs. actual for a given epoch. Measuring train and test loss is critical to see the progression of the model being trained. 
+
+`LossFunctions(Enum)` is an enum that contains our collection of loss functions. You can add new loss functions as shown in the implementation. 
+
+## **ML Trainer (`/backend/ml_trainer.py`)**
+Endpoint that deals with the training of classical ML models (eg: decision tree, random forest, linear regression, SVM, KNN). Training of classical ML models is done through sklearn! We will work on supporting the training of classical ML models in a future iteration. 
+
+## **DL Model Architecture (`/backend/model.py`)**
+This file contains the logic that takes in the user-specified DL architecture (via the drag and drop endpoint) and builds the PyTorch representation of the model in the form of `nn.Sequential()` list. One thing that would be cool to support (but will take some work) is to allow for users to create custom architectures (like Bottleneck in Resnet) and be able to drag and drop those and have this file "smartly" parse the architecture and build it
+
+## **DL Model Parser (`/backend/model_parser.py`)**
+Endpoint that takes in the user-specified DL architecture (via drag and drop endpoint) and parses the "raw array of string" into actual `torch.nn` objects that get passed to `/backend/model.py`.
+
+### Example Usage
+```
+parse_deep_user_architecture(
+    [
+        "nn.Linear(in_features=50, out_features=10)",
+        "nn.Conv2d(in_channels=3, out_channels=36, kernel_size=3, stride=2)",
+    ]
+) = [nn.Linear(in_features=50, out_features=10), nn.Conv2d(in_channels=3, out_channels=36, kernel_size=3, stride=2)]
+```
+Look carefully at the output. Do you see how the output is different from the input into `parse_deep_user_architecture()`
+
+## **Optimizers (`/backend/optimizer.py`)**
+Collection of optimizers that the user can access based on what they specify from the admin website
+
+## **Status Dynamo DB (`/backend/status_db.py`)**
+Code that creates a Dynamo DB instance to store `request_id`, `status`, `timestamp` for each record. For a given request id, we monitor the status during when the user trains their model (started, in progress, success, fail) and update it (think about the pizza tracker endpoint you see when you order Dominos). This DB serves a similar purpose.
+ 
 ## **Utility Functions (`/backend/utils.py`)**
 This file contains getter functions and functions used to generate data visualizations
 ### `generate_confusion_matrix(labels_last_epoch, y_pred_last_epoch)`

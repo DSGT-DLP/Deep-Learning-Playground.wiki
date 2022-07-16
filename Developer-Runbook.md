@@ -84,6 +84,6 @@ Below are the tools/technologies we use
 * Python
 * React.js
 * Flask
-* AWS (ECS + Fargate, ECR, EC2, Route53, Load Balancer)
+* AWS (ECS + Fargate, ECR, EC2, Route53, ACM, Load Balancer, Dynamo DB, S3)
 * Docker
 

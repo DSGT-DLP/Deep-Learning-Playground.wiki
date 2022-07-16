@@ -16,6 +16,9 @@
 
    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#deep-learning-trainer-backenddl_trainerpy">
 <code>backend/dl_trainer.py</code></a></li>
+
+   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#utility-functions-backendutilspy">
+<code>backend/utils.py</code></a></li>
    </ul>
    <li>[[Bug Manual]]</li>
    <li>[[Developer Runbook]]</li>

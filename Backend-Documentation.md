@@ -101,7 +101,7 @@ train_deep_model(model, train_loader, test_loader, optimizer, criterion, epochs,
 ## **Utility Functions (`/backend/utils.py`)**
 This file contains getter functions and functions used to generate data visualizations
 ### `generate_confusion_matrix(labels_last_epoch, y_pred_last_epoch)`
-*Confusion matrix are only generated for classification problems. 
-*This function generates a confusion matrix based on labels and prediction results returned from training.
-*`train_deep_classification_model()` from `dl_trainer` calls this function
-*The confusion matrix is generated using `matplotlib`, the plot will be saved as png to a designated directory which frontend will have access to, this is how the confusion matrix is displayed in the frontend as well as how it is being emailed
+   * Confusion matrix are only generated for classification problems. 
+   * This function generates a confusion matrix based on labels and prediction results returned from training.
+   * `train_deep_classification_model()` from `dl_trainer` calls this function
+   * The confusion matrix is generated using `matplotlib`, the plot will be saved as png to a designated directory which frontend will have access to, this is how the confusion matrix is displayed in the frontend as well as how it is being emailed

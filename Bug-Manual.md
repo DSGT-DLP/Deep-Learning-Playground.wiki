@@ -24,3 +24,7 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 4. **Issue:** Feedback form page doesn’t show up
 
 **Fix:** Ask Faris for `.env` file and put that at the root of the `frontend/playground-frontend` directory
+
+5. **Issue:** Pytest work properly on local environment, but github actions raise File Not Found Error
+
+**Fix:** Github actions run all pytests without entering the tests directory. Update file paths of tests folder or files in tests folder in a format similar to this - ``` test_dir = '' if (os.getcwd()).split('\\')[-1].split('/')[-1] == 'tests' else 'tests' ```

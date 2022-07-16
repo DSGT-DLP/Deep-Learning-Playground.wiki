@@ -103,12 +103,12 @@ This file contains getter functions and functions used to generate data visualiz
 ### `generate_confusion_matrix(labels_last_epoch, y_pred_last_epoch)`
    * This function generates a confusion matrix based on labels and prediction results returned from the last epoch of training
    * Confusion matrix are only generated for classification problems 
-   * `train_deep_classification_model()` from `dl_trainer` calls this function
+   * `train_deep_classification_model()` from `dl_trainer.py` calls this function
    * This function doesn't return anything, it will save the generated plot as png to a designated directory which will be used to display in the frontend and emailed to the user
 ### `generate_AUC_ROC_CURVE(labels_last_epoch, y_pred_last_epoch)`
    * This function generates AUC/ROC curves based on labels and prediction results returned from the last epoch of training
    * AUC/ROC curves are only generated for classification problems 
    * This works for multi-class classification as well, it uses a one-vs-all approach so we will have one curve for each class
-   * `train_deep_classification_model()` from `dl_trainer` calls this function
+   * `train_deep_classification_model()` from `dl_trainer.py` calls this function
    * This function returns raw data for the curves which will be passed to frontend to generate an interactive graph
    * The graph is also generated in the backend in addition to the graph generated in the frontend, this is to ensure that the graph can be emailed as png, which needs to be done in the backend

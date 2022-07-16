@@ -74,7 +74,7 @@ warnings", please post in the Discord with a screenshot of your error message
 5. `npm start` . Development server on localhost:3000 will start up. You should be
 seeing a drag and drop and some dropdowns along with a train button.
 
-**Once you complete the onboarding, please DM Karthik in Discord with a screenshot of**
+**Once you complete the onboarding, please DM any of the current developers in Discord with a screenshot of**
 
 **the website run on your `localhost:3000`**
 
@@ -84,6 +84,6 @@ Below are the tools/technologies we use
 * Python
 * React.js
 * Flask
-* AWS (ECS + Fargate, ECR, EC2, Route53, Load Balancer)
+* AWS (ECS + Fargate, ECR, EC2, Route53, ACM, Load Balancer, Dynamo DB, S3)
 * Docker
 

@@ -16,7 +16,7 @@ Epochs: Any positive integer
 ## Regression problem
 Default Dataset: California Housing
 
-Loss: MSELoss
+Loss: `MSELoss()`
 
 Problem Type: Regression
 

@@ -37,4 +37,5 @@ All visualizations are made on the frontend using Plotly and raw data passed fro
 - `message` (string) - error message if training failed
 - `dl_results` (JSON) - main data dictating the train and test accuracy/loss results
 - `auxiliary_outputs` (JS object) - additional data such as AUC/ROC plot and confusion matrix raw data
+
 The PT and ONNX files are created by the backend and placed in a directory `backend_outputs` accessible by the frontend.

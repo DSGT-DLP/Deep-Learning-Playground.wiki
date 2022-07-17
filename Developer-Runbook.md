@@ -56,7 +56,7 @@ good practice
 11. `conda activate dlplayground` . This will activate the conda environment
 
 12. `python -m backend.driver` . This will fire up a Flask service for which the frontend
-will interface with the backend (make sure to run this command from the `~/Deep-Learning-Playground`)
+will interface with the backend (make sure to run this command from the `~/Deep-Learning-Playground` directory)
 
 Now, our project is a web-app after all, so where's the frontend you may ask??? Well,
 follow these instructions to run the frontend

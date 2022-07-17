@@ -53,9 +53,9 @@ good practice
 
 10. `cd ../.` (get out of the conda subdirectory)
 
-11. `cd backend` . You will now be in the backend folder
+11. `conda activate dlplayground` . This will activate the conda environment
 
-12. `python driver.py` . This will fire up a Flask service for which the frontend
+12. `python -m backend.driver` . This will fire up a Flask service for which the frontend
 will interface with the backend
 
 Now, our project is a web-app after all, so where's the frontend you may ask??? Well,

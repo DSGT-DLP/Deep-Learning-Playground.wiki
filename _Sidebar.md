@@ -41,7 +41,7 @@
    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#optimizers-backendcommonoptimizerpy">
 <code>backend/common/optimizers.py</code></a></li>
 
-    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#base-dynamo-db-backendaws_helpersdynamo_db_utilsbase_dbpy">
+   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#base-dynamo-db-backendaws_helpersdynamo_db_utilsbase_dbpy">
 <code>backend/aws_helpers/dynamo_db_utils/base_db.py</code></a></li>
 
    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#status-dynamo-db-backendaws_helpersdynamo_db_utilsstatus_dbpy">

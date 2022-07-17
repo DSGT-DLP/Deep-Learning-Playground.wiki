@@ -13,3 +13,10 @@ The current UI has four main navbar items:
 - `Wiki` provides further information on the layers used and a demo video for new users
 - `Feedback` allows a user to send feedback to the DLP team via web form
 
+# Home
+Where the magic happens. This page is rendered by `Home.js` which utilizes most of the components and hosts the primary function of the app. 
+
+## High-level functionality
+Given a set of possible layers and parameters in `settings.json`, the file generates the given UI that allows the user to drag and drop the intended layers, specify the arguments of the layers, and choose the additional parameters such as `Epochs` number. These parameters and layer information are then passed to the backend's Flask route at `/run`, waits for the backend to return a JSON message, successful or not, and then renders the results based on that JSON message. 
+
+In the good case scenario, all appropriate visualizations are rendered depending on the problem type. Some, like the confusion matrix, AUC/ROC plot, and Loss results are hidden in a Regression problem. On the other side, if the train session fails for whatever reason, e.g., inputting invalid Linear layer `in` and `out` arguments, a truncated stack of the error message raised by the backend will be caught and given to the frontend where that error message will be displayed in lieu of the results. The user may opt to receive an email copy of the results before they train their data

@@ -1,7 +1,7 @@
 # About
 This page contains documentation for the files in the `/backend` directory of the Github repo. This page is regularly updated when new changes are added to these files.
 
-## **General Dataset Handler (`/backend/dataset.py`)**
+## **General Dataset Handler (`/backend/common/dataset.py`)**
 This file handles the part where the dataset is read in for training. The user can upload a dataset in the following ways (right now):
 * As a URL to the raw csv file
 * Directly upload the dataset to the website
@@ -23,7 +23,7 @@ train_loader, valid_loader = loader_from_zipped(
                         )
 ```
 
-## **Default Data Handler (`/backend/default_datasets.py`)**
+## **Default Data Handler (`/backend/common/default_datasets.py`)**
 Sometimes, the user simply wants to play around with deep learning models without the need to upload a dataset. Our application supplies some default datasets that the user can choose from as an alternative. When the user selects the "default dataset name" from the frontend dropdown (ie: boston housing, california housing, wine, iris, etc), we use `sklearn.datasets` to read in the selected default dataset and return a `pd.DataFrame` for the `dl_trainer` endpoint to use. 
 
 ### Example Usage
@@ -31,12 +31,12 @@ Sometimes, the user simply wants to play around with deep learning models withou
 get_default_dataset("iris")
 ```
 
-## **Evaluation Metrics (`/backend/dl_eval.py`)**
+## **Evaluation Metrics (`/backend/dl/dl_eval.py`)**
 This file contains functions to calculate evaluation metrics. Right now, we have support for computing accuracy for classification problems. 
 
 We call the evaluation functions within `dl_eval.py` from `dl_trainer.py`, but keep in mind that for a function like `compute_accuracy()`, you take in the actual vs. predicted values as `torch.Tensor` format. Note that if your data was somehow in the form of a numpy array, it is relatively straightforward to convert the numpy arrays to `torch.Tensor`. 
 
-## **Pretrained Models (`/backend/pretrained.py`)**
+## **Pretrained Models (`/backend/dl/pretrained.py`)**
 
 The file provides the functionality to use established model architectures (like resnet, vgg) as well as already obtained weights and biases to train on the user's image dataset. The trained metrics are updated at `backend/dl_results.csv`, and a .pt file is generated at `frontend/playground-frontend/src/backend_outputs/my_deep_learning_model.pt`
 
@@ -72,7 +72,7 @@ train(
 
 if you face any other error please tag @vidushiMaheshwari to it.
 
-## **Deep Learning Trainer (`/backend/dl_trainer.py`)**
+## **Deep Learning Trainer (`/backend/dl/dl_trainer.py`)**
 This file is a **very important** file in our codebase. This file is what orchestrates the process of training deep learning models for classification and regression problems. This function provides a general implementation for training a deep learning model in Pytorch epoch by epoch. For each epoch, the following happens:
    * Start timer
    * For each batch in the train loader, do the following
@@ -110,22 +110,22 @@ This file is a **very important** file in the backend. It essentially acts as th
 
 Note that we run the app on host 0.0.0.0 to allow for backend and frontend to be served on the same port. It's crucial for our app to work properly in production
 
-## **Email Notifier (`/backend/email_notifier.py`)**
+## **Email Notifier (`/backend/common/email_notifier.py`)**
 Endpoint that takes in email address, subject, body, attachment and sends email notification to user. This file actually does the invoking of our API Gateway endpoint which connects to AWS Lambda + AWS SES. When the user enters an email account in the website and model training happens successfully, our driver function will call this function/route.
 
-## **Loss Functions (`/backend/loss.py`)**
+## **Loss Functions (`/backend/common/loss_functions.py`)**
 Endpoint that contains the `compute_loss()` function in order to compute the loss between predicted vs. actual for a given epoch. Measuring train and test loss is critical to see the progression of the model being trained. 
 
 `LossFunctions(Enum)` is an enum that contains our collection of loss functions. You can add new loss functions as shown in the implementation. 
 
-## **ML Trainer (`/backend/ml_trainer.py`)**
+## **ML Trainer (`/backend/ml/ml_trainer.py`)**
 Endpoint that deals with the training of classical ML models (eg: decision tree, random forest, linear regression, SVM, KNN). Training of classical ML models is done through sklearn! We will work on supporting the training of classical ML models in a future iteration. 
 
-## **DL Model Architecture (`/backend/model.py`)**
+## **DL Model Architecture (`/backend/dl/dl_model.py`)**
 This file contains the logic that takes in the user-specified DL architecture (via the drag and drop endpoint) and builds the PyTorch representation of the model in the form of `nn.Sequential()` list. One thing that would be cool to support (but will take some work) is to allow for users to create custom architectures (like Bottleneck in Resnet) and be able to drag and drop those and have this file "smartly" parse the architecture and build it
 
-## **DL Model Parser (`/backend/model_parser.py`)**
-Endpoint that takes in the user-specified DL architecture (via drag and drop endpoint) and parses the "raw array of string" into actual `torch.nn` objects that get passed to `/backend/model.py`.
+## **DL Model Parser (`/backend/dl/dl_model_parser.py`)**
+Endpoint that takes in the user-specified DL architecture (via drag and drop endpoint) and parses the "raw array of string" into actual `torch.nn` objects that get passed to `/backend/dl/dl_model.py`.
 
 ### Example Usage
 ```
@@ -138,13 +138,13 @@ parse_deep_user_architecture(
 ```
 Look carefully at the output. Do you see how the output is different from the input into `parse_deep_user_architecture()`
 
-## **Optimizers (`/backend/optimizer.py`)**
+## **Optimizers (`/backend/common/optimizer.py`)**
 Collection of optimizers that the user can access based on what they specify from the admin website
 
-## **Status Dynamo DB (`/backend/status_db.py`)**
+## **Status Dynamo DB (`/backend/aws_helpers/dynamo_db_utils/status_db.py`)**
 Code that creates a Dynamo DB instance to store `request_id`, `status`, `timestamp` for each record. For a given request id, we monitor the status during when the user trains their model (started, in progress, success, fail) and update it (think about the pizza tracker endpoint you see when you order Dominos). This DB serves a similar purpose.
  
-## **Utility Functions (`/backend/utils.py`)**
+## **Utility Functions (`/backend/common/utils.py`)**
 This file contains getter functions and functions used to generate data visualizations
 ### `generate_confusion_matrix(labels_last_epoch, y_pred_last_epoch)`
    * This function generates a confusion matrix based on labels and prediction results returned from the last epoch of training

@@ -47,6 +47,7 @@
    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#utility-functions-backendutilspy">
 <code>backend/utils.py</code></a></li>
    </ul>
+   <li>[[Frontend Documentation]]</li>
    <li>[[Bug Manual]]</li>
    <li>[[Developer Runbook]]</li>
    <li>[[Examples to locally test DLP]]</li>

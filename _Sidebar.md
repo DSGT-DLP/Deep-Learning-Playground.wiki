@@ -6,7 +6,7 @@
    <ul>
       <li>[[AWS Helper Files (backend.aws_helpers)]]</li>
          <ul>
-            <li>[[Dynamo DB Files (aws_helpers.dynamo_db_utils)]]</li>
+            <li>[[Dynamo DB Utility Files (aws_helpers.dynamo_db_utils)]]</li>
                <ul>
                   <li>Hi</li>
                </ul>

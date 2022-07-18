@@ -2,10 +2,10 @@
 This page contains documentation for the files in the `/backend` directory of the Github repo. This page is regularly updated when new changes are added to these files.
 
 ## Sub-directories
-**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Helper-Files-(backend.aws_helpers)">backend.aws_helpers</a>**  
-**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-(backend.common)">backend.common</a>**  
-**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-(backend.dl)">backend.dl</a>**  
-**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Machine-Learning-Files-(backend.ml)">backend.ml</a>**  
+**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Helper-Files-(backend.aws_helpers)">/aws_helpers</a>**  
+**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-(backend.common)">/common</a>**  
+**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-(backend.dl)">/dl</a>**  
+**<a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Machine-Learning-Files-(backend.ml)">/ml</a>**  
 
 ## **Driver (`/backend/driver.py`)**
 This file is a **very important** file in the backend. It essentially acts as the point of entry into the backend

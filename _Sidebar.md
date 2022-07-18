@@ -8,7 +8,11 @@
          <ul>
             <li>[[Dynamo DB Utility Files (aws_helpers.dynamo_db_utils)]]</li>
                <ul>
-                  <li>Hi</li>
+                  <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#base-dynamo-db-backendaws_helpersdynamo_db_utilsbase_dbpy">
+<code>base_db.py</code></a></li>
+
+                  <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#status-dynamo-db-backendaws_helpersdynamo_db_utilsstatus_dbpy">
+<code>status_db.py</code></a></li>
                </ul>
          </ul>
       <li>[[Common Files (backend.common)]]</li>
@@ -60,12 +64,6 @@
 
    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#optimizers-backendcommonoptimizerpy">
 <code>backend/common/optimizers.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#base-dynamo-db-backendaws_helpersdynamo_db_utilsbase_dbpy">
-<code>backend/aws_helpers/dynamo_db_utils/base_db.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#status-dynamo-db-backendaws_helpersdynamo_db_utilsstatus_dbpy">
-<code>backend/aws_helpers/dynamo_db_utils/status_db.py</code></a></li>
 
    <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#utility-functions-backendcommonutilspy">
 <code>backend/common/utils.py</code></a></li>

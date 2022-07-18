@@ -12,7 +12,6 @@
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#status-dynamo-db-status_dbpy"> <code>status_db.py</code></a> </li>
                </ul>
          </ul>
-
       <li>[[Common Files (backend.common)]]</li>
          <ul>
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#constants-storage-constantspy"> <code>constants.py</code></a> </li>
@@ -23,7 +22,6 @@
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#optimizers-optimizerpy"> <code>optimizer.py</code></a> </li>
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#utility-functions-utilspy"> <code>utils.py</code></a> </li>
          </ul>
-
       <li>[[Deep Learning Files (backend.dl)]]</li>
          <ul>
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#evaluation-metrics-dl_evalpy"> <code>dl_eval.py</code></a> </li>
@@ -32,7 +30,6 @@
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#deep-learning-trainer-dl_trainerpy"> <code>dl_trainer.py</code></a> </li>
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#pretrained-models-pretrainedpy"> <code>pretrained.py</code></a> </li>
          </ul>
-
       <li>[[Machine Learning Files (backend.ml)]]</li>
          <ul>
             <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Machine-Learning-Files-%28backend.ml%29#ml-trainer-backendmlml_trainerpy"> <code>ml_trainer.py</code></a> </li>

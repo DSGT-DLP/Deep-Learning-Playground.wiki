@@ -12,58 +12,31 @@
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#status-dynamo-db-status_dbpy"> <code>status_db.py</code></a> </li>
                </ul>
          </ul>
+
       <li>[[Common Files (backend.common)]]</li>
          <ul>
-            <li>Hi</li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#constants-storage-constantspy"> <code>constants.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#general-dataset-handler-datasetpy"> <code>dataset.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#default-data-handler-default_datasetspy"> <code>default_datasets.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#email-notifier-email_notifierpy"> <code>email_notifier.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#loss-functions-loss_functionspy"> <code>loss_functions.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#optimizers-optimizerpy"> <code>optimizer.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Common-Files-%28backend.common%29#utility-functions-utilspy"> <code>utils.py</code></a> </li>
          </ul>
+
       <li>[[Deep Learning Files (backend.dl)]]</li>
          <ul>
-            <li>Hi</li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#evaluation-metrics-dl_evalpy"> <code>dl_eval.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#dl-model-parser-dl_model_parserpy"> <code>dl_model_parser.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#dl-model-architecture-dl_modelpy"> <code>dl_model.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#deep-learning-trainer-dl_trainerpy"> <code>dl_trainer.py</code></a> </li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Deep-Learning-Files-%28backend.dl%29#pretrained-models-pretrainedpy"> <code>pretrained.py</code></a> </li>
          </ul>
+
       <li>[[Machine Learning Files (backend.ml)]]</li>
          <ul>
-            <li>Hi</li>
+            <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Machine-Learning-Files-%28backend.ml%29#ml-trainer-backendmlml_trainerpy"> <code>ml_trainer.py</code></a> </li>
          </ul>
-   
-<li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#pretrained-models-backenddlpretrainedpy"><code>backend/dl/pretrained.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#general-dataset-handler-backendcommondatasetpy"><code>backend/common/dataset.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#default-data-handler-backendcommondefault_datasetspy">
-<code>backend/common/default_datasets.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#evaluation-metrics-backenddldl_evalpy">
-<code>backend/dl/dl_eval.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#deep-learning-trainer-backenddldl_trainerpy">
-<code>backend/dl/dl_trainer.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#utility-functions-backendcommonutilspy">
-<code>backend/common/utils.py</code></a></li>
-  
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#driver-backenddriverpy">
-<code>backend/driver.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#email-notifier-backendcommonemail_notifierpy">
-<code>backend/common/email_notifier.py</code></a></li>
-   
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#loss-functions-backendcommonloss_functionspy">
-<code>backend/common/loss_functions.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#ml-trainer-backendmlml_trainerpy">
-<code>backend/ml/ml_trainer.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#dl-model-architecture-backenddldl_modelpy">
-<code>backend/dl/dl_model.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#dl-model-parser-backenddldl_model_parserpy">
-<code>backend/dl/dl_model_parser.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#optimizers-backendcommonoptimizerpy">
-<code>backend/common/optimizers.py</code></a></li>
-
-   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Backend-Documentation#utility-functions-backendcommonutilspy">
-<code>backend/common/utils.py</code></a></li>
    </ul>
    <li>[[Frontend Documentation]]</li>
    <li>[[Bug Manual]]</li>

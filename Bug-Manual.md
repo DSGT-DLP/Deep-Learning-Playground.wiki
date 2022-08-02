@@ -28,3 +28,7 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 5. **Issue:** Pytest work properly on local environment, but github actions raise File Not Found Error
 
 **Fix:** Github actions run all pytests without entering the tests directory. Update file paths of tests folder or files in tests folder in a format similar to this - ``` test_dir = '' if (os.getcwd()).split('\\')[-1].split('/')[-1] == 'tests' else 'tests' ```
+
+6. **Issue:** `version `GLIBCXX_3.4.30' not found (required by /usr/share/miniconda/envs/dlplayground/lib/python3.9/site-packages/scipy/optimize/_highs/_highs_wrapper.cpython-39-x86_64-linux-gnu.so)`
+
+**Fix:** Make sure in the `environment.yml` file, `scipy == 1.7.4` is set. Apparently, when fastai imports a submodule from sklearn, scipy version 1.9 gets imported, which doesn't seem to compatible with the gcc running on Github Actions. 

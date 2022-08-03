@@ -1,6 +1,6 @@
 ## socket.io
 
-socket.io is event-based, so it's completely asynchronous. This helps prevent any block in execution in the frontend when passing data to the backend for training or processing, and allows for asynchronous communication from backend to frontend. One can send and receive data as follow:
+socket.io is a module used to establish a WebSocket connection between the Flask Backend and React Frontend for dual communication. It is event-based, so it is completely asynchronous. The information must be sent through one method and must be received someplace else through a different async method. This helps prevent any block in execution in the frontend when passing data to the backend for training or processing and allows for asynchronous communication from the backend to the frontend.
 
 ### Sending Information from Frontend to Backend:
 

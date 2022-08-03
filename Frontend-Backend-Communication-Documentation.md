@@ -41,4 +41,4 @@ const MyComponent = () => {
 }
 ```
 
-**Check out the changes in driver.py and TrainButton.js for an example of its usage**
+**Check out driver.py and TrainButton.js for an example of its usage**

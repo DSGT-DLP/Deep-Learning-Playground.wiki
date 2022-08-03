@@ -2,6 +2,7 @@
 
 <ul>
    <li>[[Home]]</li>
+   <li>[[Frontend-Backend Communication Documentation]]</li>
    <li>[[Backend Documentation (backend)]]</li>
    <ul>
       <li>[[AWS Helper Files (backend.aws_helpers)]]</li>

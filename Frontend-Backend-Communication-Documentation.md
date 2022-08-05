@@ -42,3 +42,9 @@ const MyComponent = () => {
 ```
 
 **Check out driver.py and TrainButton.js for an example of its usage**
+
+### Resources
+Server: <a href="https://flask-socketio.readthedocs.io/en/latest/">Flask-SocketIO</a>
+Client: <a href="https://socket.io/docs/v4/client-api/">socket.io-client</a>
+
+Contact @samarth52 for any socket.io related bugs.

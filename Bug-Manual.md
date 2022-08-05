@@ -32,3 +32,7 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 6. **Issue:** `version `GLIBCXX_3.4.30' not found (required by /usr/share/miniconda/envs/dlplayground/lib/python3.9/site-packages/scipy/optimize/_highs/_highs_wrapper.cpython-39-x86_64-linux-gnu.so)`
 
 **Fix:** Make sure in the `environment.yml` file, `scipy == 1.7.3` is set. Apparently, when fastai imports a submodule from sklearn, scipy version 1.9 gets imported, which doesn't seem to compatible with the gcc running on Github Actions. 
+
+7. **Issue** Could not generate confusion matrix.png on website
+
+**Fix** Make sure you have a visualization folder created within the frontend directory 

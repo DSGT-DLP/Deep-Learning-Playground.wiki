@@ -9,7 +9,7 @@ This page presents helpful resources to ramp yourselves up on Python, React, AWS
 
 
 ## React.js
-* "A friend actually helped me get started on React and I did a tutorial on freeCodeCamp. But I'd say this video simplifies it best, going through the basics of React, useState, useEffect, and useRef (less important): [Learn React in 30 Minutes](https://www.youtube.com/watch?v=hQAHSlTtcmY&ab_channel=WebDevSimplified)" - Faris Durrani
+* "A friend actually helped me get started on React and I did a tutorial on [freeCodeCamp](https://www.freecodecamp.org/learn/front-end-development-libraries/). But I'd say this video simplifies it best, going through the basics of React, useState, useEffect, and useRef (less important): [Learn React in 30 Minutes](https://www.youtube.com/watch?v=hQAHSlTtcmY&ab_channel=WebDevSimplified)" - Faris Durrani
 
 ## AWS
 * "A nice brief and concise video on why we use AWS in DLP: [AWS in 10 Minutes](https://www.youtube.com/watch?v=r4YIdn2eTm4&ab_channel=Simplilearn)" - Karthik Subramanian

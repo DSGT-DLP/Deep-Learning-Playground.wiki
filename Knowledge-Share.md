@@ -5,7 +5,7 @@ This page presents helpful resources to ramp yourselves up on Python, React, AWS
 ## Python
 * "This course was what got me started in Python. This course is a masterpiece in my opinion for introducing Python in an accessible manner. Check out [Python For Everybody Textbook](http://do1.dr-chuck.com/pythonlearn/EN_us/pythonlearn.pdf). You will really want to focus on chapters 2-10, 13-14 to get a good foundation for Python" - Karthik Subramanian
 
-
+* "The all-knowing truth about Pytorch for DLP: [Pytorch Official Docs](https://pytorch.org/docs/stable/index.html)" 
 
 
 ## React.js
@@ -16,7 +16,8 @@ This page presents helpful resources to ramp yourselves up on Python, React, AWS
 
 
 ## Docker
-To understand our AWS deployment, it's important to have a good understanding of Docker. At GT, you'd take CS 2110 and will interact with Docker. Docker is not something to be afraid of. It's not a very difficult concept to understand and it's very important in our project. 
+To understand our AWS deployment, it's important to have a good understanding of Docker. At Georgia Tech, you'd take a class called CS 2110 (Computer Organization and Programming) and will interact with Docker. Docker is not something to be afraid of. It's not a very difficult concept to understand and it's very important in our project. 
 
 * [What is Docker in 5 Minutes](https://www.youtube.com/watch?v=_dfLOzuIg2o&ab_channel=TechSquidTV). "Really good intro to Docker and the code examples provided in the video are nice accompaniments to the concepts" - Karthik Subramanian
 
+* "What the Heck is Docker and why care about it?". Helpful article written by TAs at Georgia Tech. put link here @faris

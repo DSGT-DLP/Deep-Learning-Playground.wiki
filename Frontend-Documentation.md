@@ -22,7 +22,7 @@ Given a set of possible layers and parameters in `settings.json`, the file gener
 In the good case scenario, all appropriate visualizations are rendered depending on the problem type. Some, like the following, are hidden in a Regression problem:
 - Confusion matrix 
 - AUC/ROC plot
-- Loss results 
+- Accuracy/Loss results 
 
 On the other side, if the train session fails for whatever reason, e.g., inputting invalid Linear layer `in` and `out` arguments, a truncated stack of the error message raised by the backend will be caught and given to the frontend where that error message will be displayed in lieu of the results. 
 

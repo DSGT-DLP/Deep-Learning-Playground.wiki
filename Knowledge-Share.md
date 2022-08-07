@@ -18,5 +18,5 @@ This page presents helpful resources to ramp yourselves up on Python, React, AWS
 ## Docker
 To understand our AWS deployment, it's important to have a good understanding of Docker. At GT, you'd take CS 2110 and will interact with Docker. Docker is not something to be afraid of. It's not a very difficult concept to understand and it's very important in our project. 
 
-* [What is Docker in 5 Minutes](https://www.youtube.com/watch?v=_dfLOzuIg2o&ab_channel=TechSquidTV). "Really good intro to Docker and the code examples provided in the video are nice accompaniments to the concepts"
+* [What is Docker in 5 Minutes](https://www.youtube.com/watch?v=_dfLOzuIg2o&ab_channel=TechSquidTV). "Really good intro to Docker and the code examples provided in the video are nice accompaniments to the concepts" - Karthik Subramanian
 

@@ -20,4 +20,4 @@ To understand our AWS deployment, it's important to have a good understanding of
 
 * [What is Docker in 5 Minutes](https://www.youtube.com/watch?v=_dfLOzuIg2o&ab_channel=TechSquidTV). "Really good intro to Docker and the code examples provided in the video are nice accompaniments to the concepts" - Karthik Subramanian
 
-* "What the Heck is Docker and why care about it?". Helpful article written by TAs at Georgia Tech. put link here @faris
+* ["What the Heck is Docker and why care about it?"](https://gtvault-my.sharepoint.com/:b:/g/personal/ashahrir3_gatech_edu/EddN5INHO61KmXBo0YrqAU0B8xUIIxN-5MC2Jk-TTts-pg?e=lxUaBN). Helpful article written by CS2110 TAs at Georgia Tech. - Karthik Subramanian

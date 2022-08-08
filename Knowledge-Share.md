@@ -7,7 +7,7 @@ This page presents helpful resources to ramp yourselves up on Python, React, AWS
 
 * "The all-knowing truth about Pytorch for DLP: [Pytorch Official Docs](https://pytorch.org/docs/stable/index.html)" 
 
-* "My internship mentor, who is a python guru, recommended this [Python Tutorials Playlist](https://youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU). This playlist covers everything there is possible to be known about python, with topics ranging from programming basics to the specifics of each popular python library. The topics are broken down into bite-size 20-minute videos and the instructor is amazing, he gets straight to the point. If you are looking for a quick start with python, just watching the first 9 videos in the "Python Tutorial for Beginners" section should be good enough, and if later you need to learn about a library such as pandas or flask, you can then refer to these sections of the playlist" - Jessi Chen
+* "My internship mentor, who is a python guru, recommended this [Python Tutorials Playlist](https://youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU). This playlist covers almost everything there is possible to be known about python in a short amount of time, with topics ranging from programming basics to the specifics of each popular python library. The topics are broken down into bite-size 20-minute videos and the instructor is amazing, he gets straight to the point. If you are looking for a quick start with python, just watching the first 9 videos in the "Python Tutorial for Beginners" section should be good enough, and if later you need to learn about a library such as pandas or flask, you can then refer to these sections of the playlist" - Jessi Chen
 
 
 ## React.js

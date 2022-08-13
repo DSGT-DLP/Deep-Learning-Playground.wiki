@@ -4,6 +4,7 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 ## Tips:
 * Never modify files while running them
 * Git CMD, Anaconda Prompt, CMD Prompt (Windows), GitKraken are helpful
+* Any time you cannot spin up the frontend, a quick fix to try is delete the `node_modules/` directory in `~/Deep-Learning-Playground/frontend/playground-frontend` and then `npm install` followed by `npm start`
 
 
 ## Troubleshooting:

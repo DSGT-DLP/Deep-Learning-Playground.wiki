@@ -19,6 +19,7 @@ You have the ability to upload or link your data file, drag/drop the building bl
 | Karthik Subramanian | 908-240-0310       |karkir0003@gmail.com|karkir0003|
 | Faris Durrani | 6789569655 |  afarisdurrani@gmail.com|farisdurrani|
 | Aniketh Swain | 4016016107 | swainaniketh@gmail.com|anikethswain|
+| Lucas Zhang | 9122576740| lucas.zhang58@gmail.com|LucasZhang58|
 | Avaye Dawadi | 4702658592| avaye.dawadi@gmail.com|avayedawadi|
 | Kinshuk Phalke | 4045197018| phalkekinshuk@gmail.com|xinslu|
 |Nicholas Zhang|862-294-7457| nicholas.zhang@gmail.com|nzhang321|

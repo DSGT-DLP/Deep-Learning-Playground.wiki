@@ -31,3 +31,4 @@ You have the ability to upload or link your data file, drag/drop the building bl
 |Jessi Chen|7036276826| chenrunjie2002@gmail.com|jcrunjie|
 |Andrew Peng|1-612-470-7535| andrewpeng02@gmail.com|andrewpeng02|
 |Austin Tsang|6787880289| austin.jht@gmail.com|Dashrekker|
+|Daniel Wu|6307969538| danielnmwu@gmail.com|dwu359|

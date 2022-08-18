@@ -33,3 +33,4 @@ You have the ability to upload or link your data file, drag/drop the building bl
 |Austin Tsang|6787880289| austin.jht@gmail.com|Dashrekker|
 |Daniel Wu|6307969538| danielnmwu@gmail.com|dwu359|
 |Ayushi Rajpoot|770-881-4604|ayushi.rajpoot04@gmail.com|ayushi308|
+|Sebastian Jaskowski|973-769-3139|jaskowskiseb@gmail.com|sebiancoder|

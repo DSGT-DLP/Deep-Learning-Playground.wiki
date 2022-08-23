@@ -25,7 +25,7 @@ You have the ability to upload or link your data file, drag/drop the building bl
 |Nicholas Zhang|862-294-7457| nicholas.zhang@gmail.com|nzhang321|
 |Emma Lawton|4705250103| emmajlawton612@gmail.com|ejlawton612|
 |Vidushi Maheshwari|4046441217 (for whatsapp)| vidushi.maheshwari12@gmail.com|vidushiMaheshwari|
-|Samarth Chadna|4706672886 (for whatsapp)| samarthchandna52@gmail.com|samarth52|
+|Samarth Chadna|4706672886| samarthchandna52@gmail.com|samarth52|
 |Dhruv Pargai|+91 9999559515| dhruvpargai1996@gmail.com|Dhruvpargai|
 |Juan Diego|4702628187| jdcaicedo.jdc@gmail.com|JuanCaicedo119|
 |Jessi Chen|7036276826| chenrunjie2002@gmail.com|jcrunjie|

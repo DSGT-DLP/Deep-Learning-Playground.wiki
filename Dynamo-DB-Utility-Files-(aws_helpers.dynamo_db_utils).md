@@ -44,3 +44,6 @@ Any BaseDDBUtil function can be performed on instances of PhoneDDBUtil, and the 
 
 ## **Status Dynamo DB (`status_db.py`)**
 Code that creates a Dynamo DB instance to store `request_id`, `status`, `timestamp` for each record. For a given request id, we monitor the status during when the user trains their model (started, in progress, success, fail) and update it (think about the pizza tracker endpoint you see when you order Dominos). This DB serves a similar purpose.
+
+## **User Dynamo DB (`user_db.py`)**
+Code that creates a Dynamo DB instance to store `user_id`, `email`, `result_uri`, `onnx_uri`, `pt_uri`, `timestamp` for each user. Each instance is created when a user creates an account. `result_uri`, `onnx_uri`, `pt_uri` store s3 uris that link to machine learning files created from a user training a dataset.

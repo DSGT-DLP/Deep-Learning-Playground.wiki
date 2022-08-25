@@ -39,3 +39,13 @@ All visualizations are made on the frontend using Plotly and raw data passed fro
 - `auxiliary_outputs` (JS object) - additional data such as AUC/ROC plot and confusion matrix raw data
 
 The PT and ONNX files are created by the backend and placed in a directory `backend_outputs` accessible by the frontend.
+
+## How to Add New Layer Options
+
+Currently, there are three layers implemented in this playgroud—Linear, ReLU, and Softmax. A developer can easily add in a new layer to be used by the user through:
+
+1. Go to [settings.js](./frontend/playground-frontend/src/settings.js)
+2. Put in (\* = required):
+   - `display_name`\*: Name of layer to be displayed to user
+   - `object_name`\*: Layer object to be passed into the backend, e.g., `nn.linear(...)`
+   - `parameters`: An array of JS objects with at least the display name of the parameters for the layer object

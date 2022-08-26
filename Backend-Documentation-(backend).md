@@ -17,6 +17,7 @@ This file is a **very important** file in the backend. It essentially acts as th
 * `train_and_output()`: Flask-SocketIO event handler that receives data regarding the user's DL/ML model, and calls `dl_drive` or `ml_drive` to train the model (frontend will send the event using `socket.io-client` and the event name `runTraining`). It sends back the results to the frontend in the form of an Event.
 * `send_email_route()`: Flask-SocketIO event handler to send an email notification to the user about their model + training result attachments. This function acts as a wrapper to an AWS API Gateway endpoint that invokes a lambda to send email notification (via AWS SES) through the `send_email()` function. TLDR, the flow is `send_email_route()` -> `send_email()` -> API Gateway -> AWS Lambda -> AWS SES
 * `frontend_log()`: Flask-SocketIO event handler that logs any log message sent from the frontend onto the Flask Debug panel in the console.
+* `update_user_settings()`: Flask-SocketIO event creator that sends an Event containing the result of updating an authenticated user's data (TODO).
 * `send_progress()`: Flask-SocketIO event creator that sends an Event containing the model's real-time training progress to the frontend.
 
 ## socket.io

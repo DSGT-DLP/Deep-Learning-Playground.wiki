@@ -18,7 +18,7 @@
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#status-dynamo-db-status_dbpy"> <code>status_db.py</code> </a></li>
                </ul>
          </ul>
-<li>[[Firebase Utility Files (backend.firebase_helpers)]]</li>
+<li>[[Firebase Helper Files (backend.firebase_helpers)]]</li>
                <ul>
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/FIrebase-Helper-Files-(backend.firebase_helpers)#firebase-firebasepy"> <code>firebase.py</code> </a></li>
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/FIrebase-Helper-Files-(backend.firebase_helpers)#authentication-authenticatepy"> <code>authenticate.py</code> </a></li>

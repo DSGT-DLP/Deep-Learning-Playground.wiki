@@ -6,6 +6,8 @@ Our team strongly believes that Machine Learning and Deep Learning can and will 
 
 TLDR: Make ML and DL as easy as drag/drop and clicking buttons just like Scratch.
 
+## How to Run on localhost
+See [README](https://github.com/karkir0003/Deep-Learning-Playground#readme)
 
 ## Functionalities
 Functionality is best shown through the website. You can access the GIF on our [`About`](https://datasciencegt-dlp.com/) page.

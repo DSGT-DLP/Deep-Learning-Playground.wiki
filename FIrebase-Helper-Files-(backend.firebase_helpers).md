@@ -5,5 +5,5 @@ This page contains documentation for the files in the `/backend/firebase_helpers
 `init_firebase()`: Uses `get_secret()` to fetch the firebase secrets from AWS Secrets Manager and initializes Firebase on the backend. This is mainly used for user authentication
 
 ## **Authentication (`authenticate.py`)**
-`authenticate()`: Uses Firebase admin to verify a given id token within request_data["authorization"]. The frontend must pass a dictionary with an `authorization: await auth.currentUser.getIdToken(true)` in the socket request. Returns true if the token is valid, and false if it is invalid.
+`authenticate()`: Uses Firebase admin to verify a given id token the request ("authorization" key). The frontend must pass a dictionary with an `authorization: await auth.currentUser.getIdToken(true)` in the socket request. Returns true if the token is valid, and false if it is invalid.
 

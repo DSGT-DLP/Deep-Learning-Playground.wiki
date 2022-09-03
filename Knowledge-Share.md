@@ -27,3 +27,5 @@ To understand our AWS deployment, it's important to have a good understanding of
 
 * ["What the Heck is Docker and why care about it?"](https://github.com/karkir0003/Deep-Learning-Playground/files/9276061/Docker_Guide_2110.pdf). Helpful article written by CS2110 TAs at Georgia Tech. - Karthik Subramanian
 
+## Misc
+* [What's all the hype behind Apache Spark and why are companies using it?](https://medium.com/@aristo_alex/apache-spark-for-beginners-d3b3791e259e)

@@ -10,4 +10,6 @@ This page contains documentation for the files in the `/backend/aws_helpers/aws_
 
 `get_secret_binary_decoded`: Gets the SecretBinary from the response from `get_secret_response`.
 
+`get_secret_env`: Get the env value from from the response from `get_secret_response`. Mainly used for `.aws\build-env.py`.
+
 `create_secret`: Creates a secret given a name, secret (JSON object), and description. If no description provided, the description defaults to an empty string.

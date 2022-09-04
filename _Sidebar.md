@@ -17,7 +17,7 @@
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#base-dynamo-db-base_dbpy"> <code>base_db.py</code> </a></li>
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Dynamo-DB-Utility-Files-(aws_helpers.dynamo_db_utils)#status-dynamo-db-status_dbpy"> <code>status_db.py</code> </a></li>
                </ul>
-            <li>[[Dynamo DB Utility Files (aws_helpers.dynamo_db_utils)]]</li>
+            <li>[[Dynamo DB Utility Files (aws_helpers.aws_secrets_utils)]]</li>
                <ul>
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Secrets-Utility-Files-(aws_secrets_utils)"> <code>aws_secrets_utils.py</code> </a></li>
                </ul>

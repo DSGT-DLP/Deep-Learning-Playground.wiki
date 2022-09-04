@@ -19,7 +19,7 @@
                </ul>
             <li>[[AWS Secrets Utility Files (aws_secrets_utils)]]</li>
                <ul>
-                  <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Secrets-Utility-Files-(aws_secrets_utils)"> <code>aws_secrets_utils.py</code> </a></li>
+                  <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Secrets-Utility-Files-(aws_secrets_utils)"> <code>aws_secrets.py</code> </a></li>
                </ul>
          </ul>
 <li>[[Firebase Helper Files (backend.firebase_helpers)]]</li>

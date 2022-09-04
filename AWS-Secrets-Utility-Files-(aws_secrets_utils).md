@@ -1,5 +1,5 @@
 # About
-This page contains documentation for the files in the `/backend/aws_helpers/dynamo_db_utils` directory of the Github repo. This page is regularly updated when new changes are added to these files.
+This page contains documentation for the files in the `/backend/aws_helpers/aws_secrets_utils` directory of the Github repo. This page is regularly updated when new changes are added to these files.
 
 ## **Base Dynamo DB (`base_db.py`)**
 Base code that defines the structure for the files that handle the manipulation of data of specific Dynamo DB tables. `dataclass` objects of type BaseData are used to define the schema of the Dynamo DB table (the attributes along with their types).

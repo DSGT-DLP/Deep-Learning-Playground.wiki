@@ -30,3 +30,4 @@ To understand our AWS deployment, it's important to have a good understanding of
 ## Misc
 * [What's all the hype behind Apache Spark and why are companies using it?](https://medium.com/@aristo_alex/apache-spark-for-beginners-d3b3791e259e)
 * [Airflow 101 with guided example](https://towardsdatascience.com/a-complete-introduction-to-apache-airflow-b7e238a33df)
+* [Introduction to FastAI](https://github.com/fastai/fastbook/blob/master/13_convolutions.ipynb)

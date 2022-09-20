@@ -83,10 +83,8 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 
 7. **Issue:** Boto3 Error: botocore.exceptions.NoCredentialsError: Unable to locate credentials
 
-    **Fix:** Once you have AWS CLI installed (installation link in README; you can verify it has been installed by typing `aws --version` in the Terminal), type in `aws configure` and enter the following details as prompted. 
+    **Fix:** Once you have AWS CLI installed (installation link in README; you can verify it has been installed by typing `aws --version` in the Terminal), type in `aws configure` and enter the following secrets as prompted. 
 
-    Not everything is required. Anything not mentioned in this table should be left as their default, i.e., clicking Enter without entering any details
+    Not everything is required. Anything not mentioned in the secrets table should be left as their default, i.e., clicking Enter without entering any details
 
-    | User name | Password     | AWS Access key ID    | AWS Secret access key                    | Console login link                                 | Default region name |
-    |-----------|--------------|----------------------|------------------------------------------|----------------------------------------------------|---------------------|
-    | dev_user  | DSGT_dlp123! | AKIAXS5IJR3CZNTV3A7L | 5VC7xCxnbNYvbD15MO8vClVFBF8THYtxEeEk48Wp | https://521654603461.signin.aws.amazon.com/console | us-west-2           |
+    Please ask Faris for access to the Secrets document

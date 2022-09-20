@@ -39,6 +39,7 @@ If that doesn't work, revert the `react-scripts` version back to its original ve
 6. **Issue:** `version `GLIBCXX_3.4.30' not found (required by /usr/share/miniconda/envs/dlplayground/lib/python3.9/site-packages/scipy/optimize/_highs/_highs_wrapper.cpython-39-x86_64-linux-gnu.so)`
 
     **Fix:** Make sure in the `environment.yml` file, `scipy == 1.7.3` is set. Apparently, when fastai imports a submodule from sklearn, scipy version 1.9 gets imported, which doesn't seem to compatible with the gcc running on Github Actions. 
+
 # Bug Manual
 Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PAGE UPDATED
 
@@ -79,3 +80,11 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 6. **Issue:** `version `GLIBCXX_3.4.30' not found (required by /usr/share/miniconda/envs/dlplayground/lib/python3.9/site-packages/scipy/optimize/_highs/_highs_wrapper.cpython-39-x86_64-linux-gnu.so)`
 
     **Fix:** Make sure in the `environment.yml` file, `scipy == 1.7.3` is set. Apparently, when fastai imports a submodule from sklearn, scipy version 1.9 gets imported, which doesn't seem to compatible with the gcc running on Github Actions. 
+
+7. **Issue:** Boto3 Error: botocore.exceptions.NoCredentialsError: Unable to locate credentials
+
+    **Fix:** Once you have AWS CLI installed (installation link in README; you can verify it has been installed by typing `aws --version` in the Terminal), type in `aws configure` and enter the following details as prompted. Not everything is required.
+
+    | User name | Password     | AWS Access key ID    | AWS Secret access key                    | Console login link                                 | Default region name |
+    |-----------|--------------|----------------------|------------------------------------------|----------------------------------------------------|---------------------|
+    | dev_user  | DSGT_dlp123! | AKIAXS5IJR3CZNTV3A7L | 5VC7xCxnbNYvbD15MO8vClVFBF8THYtxEeEk48Wp | https://521654603461.signin.aws.amazon.com/console | us-west-2           |

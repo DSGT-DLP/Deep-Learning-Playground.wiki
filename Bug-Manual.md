@@ -14,10 +14,13 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
  
 **Fix:** Make sure that the `Deep-Learning-Playground` folder is outside of OneDrive. OneDrive has tendency to sync and that takes a while since `/node_modules` directory is HUGE!
 
-
 2. **Issue:** Dev Server has been initialized using an options object that does not match the API Schema. -options.allowedHosts[0] should be a non-empty string
  
-**Fix:** Go into `package.json` in `frontend/playground-frontend` directory in the project, change `react-scripts` version from `5.*` to `4.0.3`. 
+**Fix:** 
+In order, try:
+    - Connecting to a non-GT WiFi like your home wifi or hotspot
+    - If failed, go into `package.json` in `frontend/playground-frontend` directory in the project, change `react-scripts` version from `5.*` to `4.0.3`. 
+    - If failed, cd into `frontend/playground-frontend` and run `set DANGEROUSLY_DISABLE_HOST_CHECK=true && npm start` to start the frontend
 
 **Fix #2:** If that doesn't work, revert the `react-scripts` version back to its original version. Then, remove the `"proxy": "http://localhost:8000"` line from package.json.
 

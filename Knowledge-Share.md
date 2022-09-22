@@ -18,6 +18,7 @@ This page presents helpful resources to ramp yourselves up on Python, React, AWS
 
 ## AWS
 * "A nice brief and concise video on why we use AWS in DLP: [AWS in 10 Minutes](https://www.youtube.com/watch?v=r4YIdn2eTm4&ab_channel=Simplilearn)" - Karthik Subramanian
+* AWS CDK Intro Workshop: https://cdkworkshop.com/ - Faris Durrani
 
 
 ## Docker

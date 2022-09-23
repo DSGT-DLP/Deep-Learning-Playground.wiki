@@ -40,4 +40,4 @@ You have the ability to upload or link your data file, drag/drop the building bl
 |Sebastian Jaskowski|973-769-3139|jaskowskiseb@gmail.com|sebiancoder|
 |Adith Devakonda|404-820-6011|adithdevakonda@gmail.com|ASD02|
 |Amy Chen|706-572-9360|achen4877@gmail.com|AmyCGT|
-|Archishma Goli|6782079390|archishmagoli|ArchishmaGoli|
+|Archishma Goli|6782079390|archishma.goli@gmail.com|ArchishmaGoli|

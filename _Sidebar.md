@@ -21,6 +21,12 @@
                <ul>
                   <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Secrets-Utility-Files-(aws_secrets_utils)#aws-secrets-handler-aws-secretspy"> <code>aws_secrets.py</code> </a></li>
                </ul>
+            <li>[[AWS Batch Utility Files (aws_batch_utils)]]</li>
+               <ul>
+                  <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/AWS-Batch-Utility-Files-(aws_batch_utils)#aws-batch- 
+                        helper.py"> <code>aws_batch_helper.py</code></a> 
+                  </li>
+               </ul>
          </ul>
 <li>[[Firebase Helper Files (backend.firebase_helpers)]]</li>
                <ul>

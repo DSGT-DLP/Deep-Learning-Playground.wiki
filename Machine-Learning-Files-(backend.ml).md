@@ -36,5 +36,5 @@ It also includes the following hyper-parameters (not applicable to all models):
 
 Additional details about parameters can be founded in the model documentations.
 
-** Possible Cases For Errors**
+**Possible Cases For Errors**
 - In Regression models, the intercept needs to be a boolean, and generates an error for being outside the desired range.

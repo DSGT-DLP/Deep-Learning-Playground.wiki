@@ -15,6 +15,7 @@ At first glance, it seems that option 1 is the most straightforward, but it come
 
 ### Where to find Terraform code example
 See `/dlp-terraform` directory. 
+Helpful Resource: [This fantastic documentation!](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
 
 ### Who to contact about Terraform related inquiries
 

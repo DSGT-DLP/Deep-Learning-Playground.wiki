@@ -50,3 +50,7 @@ Currently, there are three layers implemented in this playgroud—Linear, ReLU, 
    - `display_name`\*: Name of layer to be displayed to user
    - `object_name`\*: Layer object to be passed into the backend, e.g., `nn.linear(...)`
    - `parameters`: An array of JS objects with at least the display name of the parameters for the layer object
+
+## CSS Helpers
+
+1. https://css-tricks.com/snippets/css/a-guide-to-flexbox/

@@ -11,6 +11,9 @@ See [README](https://github.com/karkir0003/Deep-Learning-Playground#readme).
 
 We use NPM/NodeJS for package management on our frontend and Anaconda for the backend
 
+## How to Run Docker container in `prod` mode
+See [How to Run Docker container](https://docs.google.com/document/d/1yYzT7CCUqxnShncHEeHC1MssABntJuKUN88pTXnh_HQ/edit?usp=sharing)
+
 ## Functionalities
 Functionality is best shown through the website. You can access the GIF on our [`About`](https://datasciencegt-dlp.com/) page.
 

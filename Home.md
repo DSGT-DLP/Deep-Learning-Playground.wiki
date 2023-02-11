@@ -18,26 +18,4 @@ You have the ability to upload or link your data file, drag/drop the building bl
 
 ## Contact Information for our Dev Team
 
-| Name | Phone Number | Email Address|Github Username|
-| ----------- | ----------- |----------|----------|
-| Karthik Subramanian | 908-240-0310       |karkir0003@gmail.com|karkir0003|
-| Faris Durrani | 6789569655 |  afarisdurrani@gmail.com|farisdurrani|
-| Aniketh Swain | 4016016107 | swainaniketh@gmail.com|anikethswain|
-| Lucas Zhang | 9122576740| lucas.zhang58@gmail.com|LucasZhang58|
-| Avaye Dawadi | 4702658592| avaye.dawadi@gmail.com|avayedawadi|
-| Kinshuk Phalke | 4045197018| phalkekinshuk@gmail.com|xinslu|
-|Nicholas Zhang|862-294-7457| nicholas.zhang@gmail.com|nzhang321|
-|Emma Lawton|4705250103| emmajlawton612@gmail.com|ejlawton612|
-|Vidushi Maheshwari|4046441217 (for whatsapp)| vidushi.maheshwari12@gmail.com|vidushiMaheshwari|
-|Samarth Chadna|4706672886| samarthchandna52@gmail.com|samarth52|
-|Dhruv Pargai|+91 9999559515| dhruvpargai1996@gmail.com|Dhruvpargai|
-|Juan Diego|4702628187| jdcaicedo.jdc@gmail.com|JuanCaicedo119|
-|Jessi Chen|7036276826| chenrunjie2002@gmail.com|jcrunjie|
-|Andrew Peng|1-612-470-7535| andrewpeng02@gmail.com|andrewpeng02|
-|Austin Tsang|6787880289| austin.jht@gmail.com|Dashrekker|
-|Daniel Wu|6307969538| danielnmwu@gmail.com|dwu359|
-|Ayushi Rajpoot|770-881-4604|ayushi.rajpoot04@gmail.com|ayushi308|
-|Sebastian Jaskowski|973-769-3139|jaskowskiseb@gmail.com|sebiancoder|
-|Adith Devakonda|404-820-6011|adithdevakonda@gmail.com|ASD02|
-|Amy Chen|706-572-9360|achen4877@gmail.com|AmyCGT|
-|Archishma Goli|678-207-9390|archishma.goli@gmail.com|ArchishmaGoli|
+See https://docs.google.com/spreadsheets/d/1fTgHjGjfxqjAjwfxhxVbPynJS8r5ahXU6enNK9tpG5w/edit?usp=sharing

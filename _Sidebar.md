@@ -7,6 +7,7 @@
    <ul>
       <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Frontend-Backend-Communication-Documentation#sending-information-from-frontend-to-backend">socket.io: Frontend to Backend</a></li>
       <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Frontend-Backend-Communication-Documentation#sending-information-from-backend-to-frontend">socket.io: Backend to Frontend</a></li>
+      <li><a href="https://github.com/DSGT-DLP/Deep-Learning-Playground/wiki/Using-Postman-to-query-the-backend">Postman</a></li>
    </ul>
    <li>[[Backend Documentation (backend)]]</li>
    <ul>

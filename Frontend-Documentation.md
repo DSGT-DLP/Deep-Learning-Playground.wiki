@@ -63,4 +63,6 @@ Content is first organized into **modules**, and then each module is divided int
 - `frQuestion`: A free-response question, which can be answered by a user and marked correct or incorrect based on a case-insensitive exact text match.
 - `exercise`: A drag-and-drop environment similar to the primary DLP tool where users are presented with a simplified interface so that they can practice building models like they might build in the real DLP tool. Users can then be evaluated and given points based on the accuracy these models achieve.
 
-Of the above components, 
+Of the above components, `mcQuestion`, `frQuestion`, and `exercise` contribute to points for a user. The modular nature of the way the modules are set up also ensures that new components can be added easily by making new React components, and then editing the `LearnContent.tsx` file to account for the new components.
+
+The content data itself is stored in the `LearningModulesContent.tsx` typescript file. The content is organized as a typescript object containing the modules, sections, and content blocks in hierarchical fashion, with each module being indexed starting at 0, each section within each module also being indexed starting at zero, and each content block similarly being assigned an index. (Note that this means that three indices are required to specify a specific content block: module, section, content block). When the pages are rendered, React iterates through the content blocks in the specific section to render and dynamically creates the appropriate content react components.

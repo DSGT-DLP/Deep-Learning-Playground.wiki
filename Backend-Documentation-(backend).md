@@ -19,6 +19,8 @@ This file is a **very important** file in the backend. It essentially acts as th
 * `frontend_log()`: Flask-SocketIO event handler that logs any log message sent from the frontend onto the Flask Debug panel in the console.
 * `update_user_settings()`: Flask-SocketIO event creator that sends an Event containing the result of updating an authenticated user's data (TODO).
 * `send_progress()`: Flask-SocketIO event creator that sends an Event containing the model's real-time training progress to the frontend.
+* 'getUserProgressData()': Flask-SocketIO event handler that, given a userID, fetches the corresponding user progress data (consisting of points earned for each question in each module/section) from the 'userProgress' DynamoDB table and returns it to the frontend
+* 'updateUserProgressData()': Flask-SocketIO event handler that, given a userID, moduleID, sectionID, and questionID, updates the DynamoDB table entry for the user by incrementing the respective point value.
 
 ## socket.io
 Refer to <a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Frontend-Backend-Communication-Documentation">Frontend-Backend Communication Documentation</a> for the usage of socket.io for this dual asynchronous communication between backend and frontend.

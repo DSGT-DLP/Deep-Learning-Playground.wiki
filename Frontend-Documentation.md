@@ -50,3 +50,17 @@ Currently, there are three layers implemented in this playgroud—Linear, ReLU, 
    - `display_name`\*: Name of layer to be displayed to user
    - `object_name`\*: Layer object to be passed into the backend, e.g., `nn.linear(...)`
    - `parameters`: An array of JS objects with at least the display name of the parameters for the layer object
+
+# Learning Modules
+The Learning Modules page is designed to teach users the basics of deep learning so that they can use DLP without needing to know any heavy math. It is built in a typical, slightly-gamified khan-academy style, featuring multi-modal content such as photos, quizzes, exercises, and text.
+
+Content is first organized into **modules**, and then each module is divided into **sections**. Each section then consists of multiple content blocks, which can be of many different types. The types of content currently supported are listed below.
+
+- `text`: This content type simply consists of a block of text.
+- `heading1`: This is a simple bolded heading
+- `image`: A png image
+- `mcQuestion`: A multiple-choice question, which can be answered by a user and marked correct or incorrect.
+- `frQuestion`: A free-response question, which can be answered by a user and marked correct or incorrect based on a case-insensitive exact text match.
+- `exercise`: A drag-and-drop environment similar to the primary DLP tool where users are presented with a simplified interface so that they can practice building models like they might build in the real DLP tool. Users can then be evaluated and given points based on the accuracy these models achieve.
+
+Of the above components, 

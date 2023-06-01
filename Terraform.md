@@ -19,6 +19,7 @@ Helpful Resource: [This fantastic documentation!](https://registry.terraform.io/
 
 ### How to get setup on Terraform
 1. Follow the installation instructions from Hashicorp [here](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli)
+2. Configure the AWS credentials for Terraform to use. Follow instructions in the README to install AWS CLI
 2. `cd ~/Deep-Learning-Playground`
 3. `cd dlp-terraform`
 4. `terraform init` - this starts terraform and loads up the cache

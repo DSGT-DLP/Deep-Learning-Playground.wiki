@@ -17,6 +17,13 @@ At first glance, it seems that option 1 is the most straightforward, but it come
 See `/dlp-terraform` directory. 
 Helpful Resource: [This fantastic documentation!](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
 
+### How to get setup on Terraform
+1. Follow the installation instructions from Hashicorp [here](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli)
+2. `cd ~/Deep-Learning-Playground`
+3. `cd dlp-terraform`
+4. `terraform init` - this starts terraform and loads up the cache
+5. You're ready to go!
+
 ### Who to contact about Terraform related inquiries
 
 @thomaschin35, @farisdurrani, @karkir0003 and of course dlp@datasciencegt.org

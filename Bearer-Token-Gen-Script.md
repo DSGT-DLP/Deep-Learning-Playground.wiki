@@ -1,1 +1,1 @@
-bearer token gen page
+This script streamlines the process to get a bearer token for a registered user. The script can be run in the command line. Contact senior devs for credentials and script.

@@ -3,6 +3,7 @@
 <ul>
    <li>[[Home]]</li>
    <li>[[Terraform]]</li>
+   <li>[[Bearer-Token-Gen-Script]]</li>
    <li>[[Frontend-Backend Communication Documentation]]</li>
    <ul>
       <li><a href="https://github.com/karkir0003/Deep-Learning-Playground/wiki/Frontend-Backend-Communication-Documentation#sending-information-from-frontend-to-backend">socket.io: Frontend to Backend</a></li>

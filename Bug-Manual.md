@@ -88,3 +88,6 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
     Not everything is required. Anything not mentioned in the secrets table should be left as their default, i.e., clicking Enter without entering any details
 
     Please ask Faris for access to the Secrets document
+
+8. **Issue:** `conda` not recognized by `zsh`
+Solution FYI. Follow this link for the fix: https://stackoverflow.com/questions/31615322/zsh-conda-pip-installs-command-not-found

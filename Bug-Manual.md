@@ -91,3 +91,9 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 
 8. **Issue:** `conda` not recognized by `zsh`
 Solution FYI. Follow this link for the fix: https://stackoverflow.com/questions/31615322/zsh-conda-pip-installs-command-not-found
+
+9. **Issue:** WSL not running after installation
+Solution: Try restarting the laptop
+
+10. **Issue:** `command not found: nvm` after installing nvm [Windows]
+Solution: Add NVM to PATH on Windows after installing

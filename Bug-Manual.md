@@ -83,11 +83,7 @@ Place to put common bugs + how to fix them (as a developer). PLEASE KEEP THIS PA
 
 7. **Issue:** Boto3 Error: botocore.exceptions.NoCredentialsError: Unable to locate credentials
 
-    **Fix:** Once you have AWS CLI installed (installation link in README; you can verify it has been installed by typing `aws --version` in the Terminal), type in `aws configure` and enter the following secrets as prompted. 
-
-    Not everything is required. Anything not mentioned in the secrets table should be left as their default, i.e., clicking Enter without entering any details
-
-    Please ask Faris for access to the Secrets document
+    **Fix:** Once you have AWS CLI installed (installation link in README; you can verify it has been installed by typing `aws --version` in the Terminal), type in `aws configure` and enter the following secrets as prompted using the values in [Secrets](https://docs.google.com/spreadsheets/d/1fRndo-7u0MXghiZoMp3uBepDBW9EghcJ9IL4yS0TdD8/edit?usp=sharing).
 
 8. **Issue:** `conda` not recognized by `zsh`
 Solution FYI. Follow this link for the fix: https://stackoverflow.com/questions/31615322/zsh-conda-pip-installs-command-not-found
